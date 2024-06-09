@@ -9,10 +9,10 @@ Esta API ha sido desarrollada en Spring Boot para una aplicación Android. Propo
 - **Autenticación**: Implementa autenticación basada en JWT (JSON Web Tokens) para asegurar que solo usuarios autenticados puedan acceder a ciertas funcionalidades. Además, proporciona mecanismos para el registro y login de usuarios.
 
 ## Tecnologías Utilizadas
-- **Spring Boot**
-- **Hibernate/JPA**
-- **JWT (JSON Web Tokens)**
-- **Maven**
+- **Spring Boot**: Framework utilizado para construir la api. Proporciona un desarrollo rápido y sencillo de aplicaciones Java.
+- **Hibernate/JPA**: Utilizado para la persistencia de datos y el manejo de la base de datos MySql.
+- **JWT (JSON Web Tokens)**: Usado para la autenticación segura de los usuarios.
+- **Maven**: Herramienta de gestión de proyectos y dependencias.
 
 ## Arquitectura
 
